@@ -1,5 +1,5 @@
 ## Quick Start: Psychopy + Gazepoint (eye movement) + Gazepoint (biometrics) + OpenBCI (EEG) + Mouse movement demo
-[Demo can be found here.](https://github.tamu.edu/CognitionLab/OpenSync/tree/master/Demo)
+[Demo can be found here.](https://github.com/moeinrazavi/OpenSync/tree/master/Demo/PsychoPy)
 
 Here we will show a simple arrow flanker task using Psychopy and integrate eye movement, heart rate, GSR (galvanic skin response), EEG, and mouse movement measures. For eye movement, GSR, and heart rate, we use Gazepoint (https://www.gazept.com/) and for EEG, we use OpenBCI (https://openbci.com/). This flanker task has only 4 trials (<<<<<, >>>>>, <<><<, >><>>).
 
