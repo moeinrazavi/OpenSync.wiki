@@ -31,4 +31,4 @@
 
 Other functions:
 
-![](https://github.tamu.edu/CognitionLab/OpenSync/blob/master/pics/opensync_and_psychopy1.png)
+![](https://github.com/moeinrazavi/OpenSync/blob/master/pics/opensync_and_psychopy.png)
