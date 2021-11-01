@@ -6,4 +6,4 @@ Welcome to the OpenSync wiki!
 4. [API reference](https://github.com/moeinrazavi/OpenSync/wiki/API-Reference)
 5. [Demo](https://github.com/moeinrazavi/OpenSync/wiki/Demo)
 6. [Analyzing Data](https://github.com/moeinrazavi/OpenSync/wiki/Analyzing-data-(.xdf))
-7. [Using OpenSync with PsychoPy](https://github.tamu.edu/CognitionLab/OpenSync/wiki/7.-OpenSync-and-Psychopy)
+7. [Using OpenSync with PsychoPy](https://github.com/moeinrazavi/OpenSync/wiki/OpenSync-and-Psychopy)
