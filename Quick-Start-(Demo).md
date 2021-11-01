@@ -13,7 +13,7 @@ Below is a screenshot of a simple arrow flanker task. This task has only 4 trial
 ![](https://github.com/moeinrazavi/OpenSync/blob/master/pics/psychopy_initialize.png)
 
 In the initialization routine, we initialize OpenSync objects: OpenSync.i_o.Mouse(), OpenSync.markers.marker(), OpenSync.sensors.EEG(), OpenSync.sensors.EyeTracking(). For EEG, we also specify the device we use. Here we select OpenBCI_Cytron(). For Gazepoint Biometrics, select biometrics = True; Eye_Tracking.Gazepoint(biometrics=True). From here on, all data are recorded and saved in OpenSync.record_data("OpenSyncTest.xdf"). 
-![](https://github.tamu.edu/CognitionLab/OpenSync/blob/master/pics/psychopy_initialize2.png)
+![](https://github.com/moeinrazavi/OpenSync/blob/master/pics/psychopy_initialize2.png)
 
 At the very end of the experiment, we stop recording. Don't forget to include OpenSync.stop_record(). If not, OpenSync keeps recording sensor data.
 
