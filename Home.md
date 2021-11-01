@@ -1,6 +1,6 @@
 Welcome to the OpenSync wiki!
 
-1. [What is OpenSync?](https://github.tamu.edu/CognitionLab/OpenSync/wiki/1.-What-is-OpenSync%3F)
+1. [What is OpenSync?](https://github.com/moeinrazavi/OpenSync/wiki/1.-What-is-OpenSync%3F)
 2. [Installation](https://github.tamu.edu/CognitionLab/OpenSync/wiki/2.-Installation)
 3. [Quick Start](https://github.tamu.edu/CognitionLab/OpenSync/wiki/3.-Quick-Start-(Demo))
 4. [API reference](https://github.tamu.edu/CognitionLab/OpenSync/wiki/4.-API-Reference)
