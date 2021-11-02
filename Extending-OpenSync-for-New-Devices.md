@@ -9,3 +9,4 @@ The example below shows how to extend OpenSync for g.tec Unicorn EEG device usin
 6. Save and build the modified SDK.
 7. Add a function in OpenSync to run the modified SDK (here in "sensors" module).
 ![](https://github.com/moeinrazavi/OpenSync/blob/master/pics/protocol_1%2C2%2C3.png)
+![](https://github.com/moeinrazavi/OpenSync/blob/master/pics/protocol_4%2C5.png)
