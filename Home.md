@@ -7,3 +7,4 @@ Welcome to the OpenSync wiki!
 5. [Demo](https://github.com/moeinrazavi/OpenSync/wiki/Demo)
 6. [Analyzing Data](https://github.com/moeinrazavi/OpenSync/wiki/Analyzing-data-(.xdf))
 7. [Using OpenSync with PsychoPy](https://github.com/moeinrazavi/OpenSync/wiki/OpenSync-and-Psychopy)
+8. [Extending OpenSync for New Devices](https://github.com/moeinrazavi/OpenSync/wiki/Extending-OpenSync-for-New-Devices)
